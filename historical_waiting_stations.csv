@@ -1,0 +1,39 @@
+station_id,station_name,num_runs_with_queue,avg_max_queue,avg_wait_time
+4199.12,Carlton Ave & Dean St,2,2.0,3.31
+5788.13,Lafayette St & E 8 St,2,4.5,6.52
+6131.1,E 24 St & Park Ave S,2,1.0,3.28
+6140.05,W 21 St & 6 Ave,4,6.5,7.72
+6173.08,Broadway & W 25 St,3,4.0,6.74
+6289.06,Broadway & W 29 St,2,2.5,5.39
+6322.01,E 33 St & 5 Ave,2,2.0,6.37
+6747.07,8 Ave & W 49 St,3,3.67,3.97
+6912.01,7 Ave & Central Park South,3,3.0,7.49
+6948.1,Broadway & W 58 St,4,2.25,2.99
+5340.01,N 7 St & Driggs Ave,2,1.0,1.23
+5343.11,Orchard St & Grand St,3,1.33,1.46
+5905.14,University Pl & E 14 St,5,6.0,9.07
+6197.08,E 33 St & 1 Ave,6,2.83,4.23
+6233.04,Pier 61 at Chelsea Piers,2,5.0,2.1
+7260.09,Amsterdam Ave & W 73 St,2,2.0,1.94
+5184.08,West St & Liberty St,3,1.67,1.69
+5204.05,S 4 St & Wythe Ave,2,1.0,1.88
+5329.03,West St & Chambers St,2,3.5,2.95
+6197.11,2 Ave & E 31 St,2,1.5,0.48
+6389.09,E 39 St & Lexington Ave,2,1.5,0.0
+6474.11,E 40 St & 5 Ave,2,2.0,1.83
+6535.04,W 34 St & Hudson Blvd E,3,3.0,7.01
+6726.01,11 Ave & W 41 St,3,1.67,0.89
+7116.04,W 67 St & Broadway,2,2.0,4.04
+5492.05,Cleveland Pl & Spring St,3,6.0,11.1
+5763.03,Carmine St & 6 Ave,3,1.0,0.5
+6459.07,W 30 St & 10 Ave,3,3.0,3.4
+6753.08,1 Ave & E 62 St,2,2.0,1.36
+5303.06,Clinton St & Grand St,2,1.5,1.48
+6432.09,Park Ave & E 42 St,2,3.0,7.53
+6602.03,W 41 St & 8 Ave,2,4.5,10.95
+7079.06,Central Park W & W 68 St,2,1.0,2.64
+6876.04,Central Park S & 6 Ave,2,1.0,0.0
+6364.07,6 Ave & W 33 St,2,3.5,2.43
+6492.08,9 Ave & W 33 St,2,2.5,2.19
+5388.01,Kent Ave & Grand St,2,2.0,2.89
+6839.15,Central Park S & Grand Army Plaza,2,4.5,0.01
